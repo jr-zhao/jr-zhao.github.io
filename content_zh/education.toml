@@ -1,0 +1,10 @@
+title = "教育经历"
+
+[[sections]]
+type = "timeline"
+
+[[sections.items]]
+title = "北京邮电大学"
+subtitle = "计算机科学与技术 · 工学学士"
+date = "2023 年 9 月 – 2027 年 7 月"
+icon = "graduation-cap"

@@ -1,0 +1,11 @@
+type = "page"
+title = "Education"
+
+[[sections]]
+type = "timeline"
+
+[[sections.items]]
+title = "Beijing University of Posts and Telecommunications"
+subtitle = "B.Eng. in Computer Science and Technology"
+date = "Sep 2023 – Jul 2027"
+icon = "graduation-cap"

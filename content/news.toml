@@ -1,0 +1,17 @@
+type = "page"
+title = "News"
+
+[[sections]]
+type = "list"
+
+[[sections.items]]
+date = "Dec 16, 2026"
+content = "Two papers were accepted at **ICLR 2027** (first author on both)."
+
+[[sections.items]]
+date = "Apr 30, 2026"
+content = "One paper was accepted at **ICML 2026** (first author)."
+
+[[sections.items]]
+date = "Jul 2025"
+content = "I joined [CASIA](http://english.ia.cas.cn/) as a research intern."

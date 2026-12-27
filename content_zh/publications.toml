@@ -1,0 +1,6 @@
+title = "代表论文"
+
+[[buttons]]
+field = "paper_link"
+icon = "external-link"
+label = "论文"

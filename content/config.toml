@@ -1,0 +1,72 @@
+[site]
+title = "Jiangrui Zhao"
+description = "Jiangrui Zhao, a computer science undergraduate at BUPT. I study natural language processing, large language models, and AI4SE, with a focus on LLM post-training and coding agents."
+favicon = "/favicon.svg"
+url = "https://jr-zhao.github.io"
+
+[author]
+name = "Jiangrui Zhao"
+aliases = ["赵江睿", "J. Zhao"]
+title = "Computer Science Undergraduate"
+institution = "Beijing University of Posts and Telecommunications"
+
+[features]
+enable_likes = false
+enable_one_page_mode = true
+
+[theme]
+name = "paper"
+font = "source-serif"
+accent = "#245f9b"
+mode = "light"
+switcher = true
+
+[theme.dark]
+accent = "#96caff"
+
+[i18n]
+enabled = true
+locales = ["en", "zh"]
+default_locale = "en"
+mode = "fixed"
+fixed_locale = "en"
+persist = true
+switcher = true
+
+[i18n.labels]
+en = "English"
+zh = "中文"
+
+[[navigation]]
+title = "About"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "News"
+type = "page"
+target = "news"
+href = "/news"
+
+[[navigation]]
+title = "Publications"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "Experience"
+type = "page"
+target = "experience"
+href = "/experience"
+
+[[navigation]]
+title = "Education"
+type = "page"
+target = "education"
+href = "/education"
+
+[footer]
+text = "© Jiangrui Zhao"
+show_date = false

@@ -1,0 +1,42 @@
+[site]
+title = "赵江睿"
+description = "赵江睿，北京邮电大学计算机科学专业本科生。研究方向为自然语言处理、大语言模型和 AI4SE，尤其关注大模型后训练和编程智能体。"
+
+[author]
+name = "赵江睿"
+aliases = ["Jiangrui Zhao", "J. Zhao"]
+title = "计算机科学专业本科生"
+institution = "北京邮电大学"
+
+[[navigation]]
+title = "关于我"
+type = "page"
+target = "about"
+href = "/"
+
+[[navigation]]
+title = "动态"
+type = "page"
+target = "news"
+href = "/news"
+
+[[navigation]]
+title = "论文"
+type = "page"
+target = "publications"
+href = "/publications"
+
+[[navigation]]
+title = "经历"
+type = "page"
+target = "experience"
+href = "/experience"
+
+[[navigation]]
+title = "教育"
+type = "page"
+target = "education"
+href = "/education"
+
+[footer]
+text = "© 赵江睿"

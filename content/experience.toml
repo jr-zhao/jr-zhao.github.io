@@ -1,0 +1,14 @@
+type = "page"
+title = "Experience"
+
+[[sections]]
+type = "timeline"
+
+[[sections.items]]
+title = "Institute of Automation, Chinese Academy of Sciences"
+link = "http://english.ia.cas.cn/"
+subtitle = "Research Intern"
+place = "National Key Laboratory of Cognition and Decision Intelligence for Complex Systems"
+date = "Jul 2025 – Dec 2026"
+icon = "flask-conical"
+content = "We studied how to use rubrics as rewards in LLM post-training to provide reliable feedback on open-ended tasks."

@@ -1,0 +1,13 @@
+title = "经历"
+
+[[sections]]
+type = "timeline"
+
+[[sections.items]]
+title = "中国科学院自动化研究所"
+link = "https://ia.cas.cn/"
+subtitle = "科研实习生"
+place = "复杂系统认知与决策国家级重点实验室"
+date = "2025 年 7 月 – 2026 年 12 月"
+icon = "flask-conical"
+content = "我们主要研究大模型后训练中的 Rubrics as Rewards，关注如何为开放式任务提供可靠的奖励信号。"

@@ -1,0 +1,16 @@
+type = "about"
+title = "About"
+
+[[sections]]
+type = "custom"
+id = "intro"
+component = "Intro"
+source = "bio.md"
+
+[sections.props]
+email = "jimmyzhao2005@gmail.com"
+github = "https://github.com/jr-zhao"
+twitter = "https://x.com/jiangruizhao"
+linkedin = "https://www.linkedin.com/in/jiangrui-zhao-68b8573b7/"
+wechat = "zhaojr2005"
+photo = "/coast.jpg"

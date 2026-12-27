@@ -1,0 +1,16 @@
+title = "动态"
+
+[[sections]]
+type = "list"
+
+[[sections.items]]
+date = "2026 年 12 月 16 日"
+content = "两篇论文被 **ICLR 2027** 录用（均为第一作者）。"
+
+[[sections.items]]
+date = "2026 年 4 月 30 日"
+content = "一篇论文被 **ICML 2026** 录用（第一作者）。"
+
+[[sections.items]]
+date = "2025 年 7 月"
+content = "加入[中科院自动化所](https://ia.cas.cn/)开展科研实习。"

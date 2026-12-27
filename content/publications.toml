@@ -1,0 +1,13 @@
+type = "publication"
+title = "Selected Publications"
+source = "publications.bib"
+filters = []
+previews = "none"
+short_venues = true
+order = "file"
+paper_pages = false
+
+[[buttons]]
+field = "paper_link"
+icon = "external-link"
+label = "Paper"

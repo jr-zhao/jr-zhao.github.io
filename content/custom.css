@@ -1,0 +1,282 @@
+/* One continuous page with a coastal palette and a wide profile at the top. */
+:root {
+  --page: 1064px;
+  --edge: 36px;
+  --bar: 76px;
+  --font-body: "Inter Variable", "PingFang SC", system-ui, sans-serif;
+  --font-heading: "Source Serif 4 Variable", "Songti SC", "Noto Serif SC", serif;
+  --background: #fff;
+  --foreground: #17283d;
+  --primary: #15263d;
+  --body: #425269;
+  --strong: #253951;
+  --muted: #5d7086;
+  --surface: #fff;
+  --accent: #2464a1;
+  --accent-text: #22639f;
+  --menu-line: var(--accent);
+  --wash: #eef5fc;
+  --rule: #dce5ed;
+  --neutral-50: #f6f9fc;
+  --neutral-100: #eaf1f7;
+  --neutral-200: #dce5ed;
+  --round: 1;
+  --pace: 0s;
+}
+:root.dark {
+  --background: #101b2a;
+  --foreground: #e5eff7;
+  --surface: #172538;
+  --body: #c0cfe1;
+  --strong: #d7e6f6;
+  --primary: #f4f8ff;
+  --accent-text: #98caff;
+  --accent: #8ec8ff;
+  --muted: #a6b8cf;
+  --wash: #1c324a;
+  --rule: #2c4057;
+  --neutral-50: #172537;
+  --neutral-100: #1b2d44;
+  --neutral-200: #304257;
+  --neutral-300: #b7c8dc;
+}
+html {scroll-padding-top:calc(var(--bar) + 22px)}
+body {font-family:var(--font-body); letter-spacing:-.012em}
+::selection {color:inherit; background:color-mix(in srgb,var(--accent) 20%,transparent)}
+nav > div:first-child {
+  background:color-mix(in srgb,var(--background) 94%,transparent);
+  backdrop-filter: blur(15px);
+  border-bottom:1px solid var(--rule);
+  box-shadow:none;
+}
+nav .max-w-7xl, main > .max-w-6xl, footer > .max-w-6xl {
+  width:100%; max-width:calc(var(--page) + 2*var(--edge)); padding-inline:var(--edge);
+}
+nav .max-w-7xl > div {height:var(--bar); gap:10px}
+nav .mr-auto a {
+  display:flex; align-items:center; gap:11px; font-family:var(--font-heading);
+  font-size:23px; font-weight:625; letter-spacing:-.035em;
+}
+nav .mr-auto a::before {
+  content:""; display:block; width:37px; height:36px;
+  background:url('/favicon.svg') center/contain no-repeat; flex:none;
+}
+nav [data-nav-href] {font-size:14px; font-weight:510; padding:9px 11px; color:var(--body)}
+nav [data-nav-href]:hover, nav [aria-current="page"] {color:var(--accent-text)}
+nav .menu-mark {box-shadow:none; border-radius:0; background:none}
+nav .menu-mark::after {
+  content:""; position:absolute; left:11px; right:11px; height:2px; bottom:1px; background:var(--accent); border-radius:2px;
+}
+nav .menu.relative {margin-left:7px; padding-left:17px}
+nav .menu.relative::before {content:""; position:absolute; left:0; height:20px; top:10px; border-left:1px solid var(--rule)}
+nav button[aria-label], nav summary[title], nav .noscript\:hidden {
+  border:0; background:transparent; color:var(--body); border-radius:8px;
+}
+nav button[aria-label]:hover, nav summary[title]:hover {background:var(--wash);color:var(--accent-text)}
+nav button[aria-label] svg, nav summary[title] svg:first-child {width:19px; height:19px}
+nav summary[title] {padding-inline:5px; gap:6px}
+nav summary[title] span {font-size:13px}
+nav .menu ul {border-radius:12px; background:var(--surface); box-shadow:0 7px 28px #18335713}
+nav .menu ul [aria-current=true] {background:var(--wash)}
+nav .menu-sheet {background:var(--surface)}
+#main-content {padding-top:var(--bar)}
+#main-content > .max-w-6xl {padding-block:0 75px}
+main > .max-w-6xl > .grid {display:block}
+main .grid > div:has(> .profile) {display:none}
+main section:has(> header) {margin:0 0 60px}
+main section:has(> header):last-child {margin:0}
+#about {margin:0; position:relative; z-index:2}
+#intro .intro {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 32%;
+  grid-template-rows:auto auto auto;
+  column-gap:9.6%;
+  align-items:center;
+  align-content:center;
+  padding:65px 15px 70px 0;
+}
+.name {
+  font:560 clamp(48px,5.3vw,67px)/1.08 var(--font-heading);
+  color:var(--primary); letter-spacing:-.043em; word-spacing:.026em; align-self:end;
+  display:flex; align-items:baseline; gap:23px;
+}
+.name span[lang=zh] {
+  font:500 26px/1.2 "Kaiti SC",STKaiti,KaiTi,"Songti SC",serif;
+  letter-spacing:.08em; white-space:nowrap; color:var(--muted);
+}
+:lang(zh).name {font-weight:650; font-size:55px; letter-spacing:.035em}
+.name span[lang=en] {font-size:28px; color:var(--muted); letter-spacing:-.025em; font-weight:430}
+#intro .bio {font-size:17.5px; color:var(--strong); line-height:1.72; letter-spacing:-.012em; margin:21px 0 24px; text-wrap:pretty}
+#intro .bio p {margin:0}
+#intro .bio p + p {margin-top:14px}
+#intro .bio a {color:var(--accent-text); font-weight:530; text-decoration:none; border:0}
+#intro .bio a[href$=".github.io/"] {white-space:nowrap}
+#intro .bio a:hover {text-decoration:underline; text-underline-offset:4px}
+#intro .bio:lang(zh) {line-height:1.95; font-size:17px; letter-spacing:.015em}
+.seaside {
+  grid-area:1/2/4/3; position:relative; width:100%; align-self:center; color:#4e92ce;
+}
+.photo-window {
+  overflow:hidden; position:relative; width:100%; aspect-ratio:1.11;
+  border-radius:20px; background:var(--wash); isolation:isolate;
+  box-shadow:0 5px 16px -5px #143d6015;
+}
+/* Crop in the viewport so the coastline stays just above the eye line. */
+.photo-window img {
+  position:absolute; max-width:none; width:141%; height:auto; left:50%; top:50%;
+  transform:translate(-55%,-50%);
+}
+.seaside > svg {position:absolute; pointer-events:none; overflow:visible}
+.gulls {width:23%; top:3%; left:-27%; transform:rotate(-5deg)}
+.waves {bottom:-4%; right:-7%; width:30%; filter:drop-shadow(0 -2px 0 white)}
+.contacts {align-self:start; display:flex; gap:clamp(16px,2vw,25px); align-items:center; position:relative; width:fit-content}
+.contacts > a, .wechat summary {
+  align-items:center; display:flex; gap:8px; min-height:38px; font-size:15px;
+  color:var(--primary); font-weight:550; list-style:none; cursor:pointer; transition:color .16s;
+}
+.contacts a:hover, .wechat[open] summary, .wechat summary:hover {color:var(--accent-text)}
+.contacts svg {width:19px; height:19px}
+.contacts .chevron {width:14px; height:14px; margin-left:-4px; color:var(--muted); transition:transform .2s}
+.wechat[open] .chevron {transform:rotate(180deg)}
+.wechat summary::-webkit-details-marker {display:none}
+.wechat-panel {
+  position:absolute; top:calc(100% + 6px); right:-28px; border-radius:12px;
+  border:1px solid var(--rule); box-shadow:0 8px 32px #15375320; background:var(--surface);
+  padding:13px 57px 14px 17px; min-width:181px;
+}
+.wechat-panel div {font-size:12px; color:var(--muted); margin-bottom:3px}
+.wechat-panel strong {user-select:all; font-size:16px; font-weight:600; letter-spacing:.01em}
+.wechat-panel button {position:absolute; top:50%; transform:translateY(-50%); right:12px; padding:8px; color:var(--accent-text); background:var(--wash); border-radius:7px}
+.wechat-panel button:hover {background:var(--accent);color:var(--background)}
+main section > header {margin:0 0 27px}
+main section > header h2 {
+  display:flex; align-items:center; gap:24px; margin:0;
+  font:570 33px/1.25 var(--font-heading); letter-spacing:-.033em;
+}
+main section > header h2::after {content:""; flex:1; height:1px; background:var(--rule)}
+main section > header h2:lang(zh) {font-size:29px; letter-spacing:.04em; font-weight:660}
+#news .grid:has(> .grid-cols-subgrid) {gap:12px 28px}
+#news .grid-cols-subgrid > span {
+  color:var(--accent-text); font-size:14px; line-height:1.65; margin-top:1px;
+  font-weight:580; font-variant-numeric:tabular-nums; white-space:nowrap;
+}
+#news .markdown {font-size:16px; line-height:1.65; color:var(--strong); text-wrap:pretty}
+#news .markdown p {margin:0}
+#news .markdown strong {font-weight:675; color:var(--accent-text); background:var(--wash); padding:1px 5px; border-radius:4px; white-space:nowrap}
+#news .markdown a {text-decoration:none; color:var(--accent-text); font-weight:570; white-space:nowrap}
+#news .markdown a:hover {text-decoration:underline; text-underline-offset:3px}
+#news > header {margin-bottom:20px}
+#news {margin-bottom:48px}
+#publications .card-list {gap:0}
+#publications .card {border:none; border-radius:0; padding:26px 0; background:transparent; box-shadow:none}
+#publications .card:first-child {padding-top:0}
+#publications .card:not(:last-child) {border-bottom:1px solid var(--rule)}
+#publications .card:last-child {padding-bottom:0}
+#publications .card .flex-grow {display:flex; flex-direction:column; align-items:start}
+#publications .card .line-clamp-3 {
+  display:block; overflow:visible; -webkit-line-clamp:unset;
+  font-size:15.5px; line-height:1.68; color:var(--strong); margin:0 0 10px;
+  text-wrap:pretty;
+}
+#publications .card .line-clamp-3:lang(zh) {line-height:1.85; letter-spacing:.01em}
+#publications .card .flex-grow > p.font-medium {
+  order:-1; margin:0 0 8px; font-size:12px; line-height:1.5; font-weight:675;
+  color:var(--accent-text); background:var(--wash); padding:2px 8px; border-radius:5px;
+  letter-spacing:.03em; font-variant-numeric:tabular-nums;
+}
+#publications .card h3 {font:610 19px/1.36 var(--font-body); margin:0 0 7px; color:var(--primary); letter-spacing:-.019em; text-wrap:pretty}
+#publications .card h3 + p {font-size:14.5px; color:var(--body); line-height:1.55; margin:0 0 10px}
+#publications .card h3 + p .font-semibold {color:var(--strong); font-weight:620}
+#publications .card .mt-auto {gap:5px 18px}
+#publications .mt-auto :is(a,button) {
+  color:var(--accent-text); background:none; font-size:13.5px; font-weight:535;
+  padding:2px 0; letter-spacing:-.01em; min-height:25px;
+}
+#publications .mt-auto svg {width:15px; height:15px; stroke-width:1.8}
+#publications .mt-auto :is(a,button):hover, #publications [aria-expanded=true] {text-decoration:underline; text-underline-offset:4px}
+#publications .card .flex-grow > .overflow-hidden {width:100%}
+#publications .card .overflow-hidden .border {background:var(--neutral-50); border:1px solid var(--rule); border-radius:10px}
+#publications pre {overflow-wrap:anywhere}
+:is(#experience,#education) ol {margin-top:5px}
+:is(#experience,#education) li {padding-left:39px}
+:is(#experience,#education) li > span {border:1px solid var(--rule); background:var(--wash)}
+:is(#experience,#education) li::before {background:var(--rule)}
+:is(#experience,#education) h3 {margin-bottom:4px; text-wrap:pretty}
+#experience h3 a {color:var(--accent-text)}
+#experience h3 a:hover {text-decoration:underline; text-underline-offset:4px}
+:is(#experience,#education) li > div > span {font-variant-numeric:tabular-nums; color:var(--muted)}
+#experience .markdown {font-size:15px; line-height:1.7; color:var(--body); max-width:840px; text-wrap:pretty}
+footer {background:var(--background); border-color:var(--rule)}
+footer > div {display:flex; justify-content:space-between; align-items:center; font-size:13px; color:var(--muted)}
+footer > div > div {margin:0}
+footer p > span.ml-2 {display:none}
+@media (max-width:1023px) {
+  :root {--edge:5.1vw; --bar:66px}
+  #intro .intro {column-gap:7%; grid-template-columns:1fr 30%; padding:54px 8px 57px 0}
+  .name {font-size:clamp(40px,5.7vw,54px); gap:14px}
+  .name span[lang=zh] {font-size:22px}
+  #intro .bio {font-size:16px}
+  .gulls {left:-21%; top:-10%}
+  .contacts {gap:clamp(11px,1.65vw,17px)}
+  .contacts a,.wechat summary {gap:6px; font-size:14px}
+  nav .menu.relative::before {display:none}
+}
+@media (max-width:740px) {
+  :root {--edge:5.4vw; --bar:62px}
+  nav .mr-auto a {font-size:20px; gap:7px}
+  nav .mr-auto a::before {width:31px; height:29px}
+  nav .max-w-7xl > div {gap:1px}
+  nav .menu.relative {margin:0; padding:0}
+  #intro .intro {padding:39px 0 44px; grid-template-columns:minmax(0,1fr) 28%; column-gap:10px}
+  .name, :lang(zh).name {font-size:clamp(30px,7.85vw,45px); align-items:start; flex-direction:column; align-self:center; gap:9px}
+  .name span[lang=zh] {font-size:19px}
+  .name span[lang=en] {font-size:21px}
+  .seaside {grid-area:1/2}
+  .photo-window {aspect-ratio:1; border-radius:14px}
+  .photo-window img {width:169%; transform:translate(-56%,-49%)}
+  .gulls {display:none}
+  .waves {right:-8%; width:44%}
+  #intro .bio {grid-column:1/-1; margin:24px 0 14px; font-size:16px; line-height:1.65}
+  #intro .bio:lang(zh) {font-size:16px; line-height:1.8}
+  .contacts {grid-column:1/-1; gap:clamp(12px,3.6vw,25px); max-width:100%}
+  .contacts a,.wechat summary {font-size:14px; gap:6px}
+  .wechat-panel {right:0}
+  main section:has(> header) {margin-bottom:44px}
+  main section > header h2, main section > header h2:lang(zh) {font-size:26px; gap:15px}
+  main section > header {margin-bottom:21px}
+  #publications .card {padding:22px 0}
+  #news {margin-bottom:38px}
+  #news .grid:has(> .grid-cols-subgrid) {gap:12px 14px}
+  #news .grid-cols-subgrid > span {font-size:13px; min-width:0}
+  #news .markdown, #publications .card .line-clamp-3 {font-size:15px}
+  #publications .card h3 {font-size:17px}
+  #publications .card h3 + p {font-size:14px}
+  :is(#experience,#education) h3 {font-size:17px}
+  :is(#experience,#education) li {padding-left:33px}
+  :is(#experience,#education) li > div > span {font-size:13px; margin-bottom:4px}
+  #main-content > .max-w-6xl {padding-bottom:42px}
+}
+@media (max-width:645px) {
+  #publications .card .flex-grow > p.font-medium {font-size:11px}
+  #publications .card h3 {font-size:16.5px; text-wrap:pretty}
+  #publications .mt-auto :is(a,button) {min-height:32px}
+  #publications .card .mt-auto {column-gap:16px}
+}
+@media (max-width:540px), (min-width:741px) and (max-width:805px) {
+  .contacts {width:min(100%,298px); gap:4px; justify-content:space-between; margin-left:-11px}
+  .contacts a, .wechat summary {justify-content:center; min-width:44px; min-height:44px}
+  .contacts a > span, .wechat summary > span {
+    position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap;
+  }
+  .contacts svg {width:21px; height:21px}
+  .wechat summary svg:first-child {width:24px; height:24px}
+  .contacts .chevron {display:none}
+}
+@media (max-width:360px) {
+  nav .mr-auto a {font-size:17px; gap:5px}
+  nav .mr-auto a::before {width:26px}
+  .name {font-size:28px}
+}
+@media (prefers-reduced-motion:reduce) {
+  #root *, #root *::before, #root *::after {animation:none!important; transition:none!important}
+}
