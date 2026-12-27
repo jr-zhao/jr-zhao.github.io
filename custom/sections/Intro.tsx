@@ -1,12 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
 import { Check, ChevronDown, Copy, Mail } from 'lucide-react';
 import { Image, Link, Markdown, useLocale, type SectionProps } from '@/custom';
+import { brandIcons } from '@/lib/brandIcons';
 
 interface Contact {
   email: string;
   github: string;
   twitter?: string;
   linkedin?: string;
+  xiaohongshu?: string;
   wechat: string;
   photo: string;
 }
@@ -68,7 +70,7 @@ function WeChat({ id, zh }: { id: string; zh: boolean }) {
 
 export default function Intro({ props, content }: SectionProps<Contact>) {
   const zh = useLocale() === 'zh';
-  const { email, github, twitter, linkedin, wechat, photo } = props;
+  const { email, github, twitter, linkedin, xiaohongshu, wechat, photo } = props;
   return (
     <div className="intro">
       <h1 className="name">
@@ -107,6 +109,13 @@ export default function Intro({ props, content }: SectionProps<Contact>) {
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
               <path fillRule="evenodd" d="M3 1.5h18A1.5 1.5 0 0 1 22.5 3v18a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 21V3A1.5 1.5 0 0 1 3 1.5ZM4.5 9.4v10h3.1v-10H4.5Zm1.55-5A1.8 1.8 0 1 0 6.05 8a1.8 1.8 0 1 0 0-3.6ZM9.6 9.4v10h3.1v-5c0-1.4.3-2.6 2-2.6s1.7 1.6 1.7 2.7v4.9h3.1v-5.5c0-2.7-.5-4.7-3.7-4.7-1.5 0-2.5.8-3 1.6V9.4H9.6Z"/>
             </svg><span>LinkedIn</span>
+          </Link>
+        )}
+        {xiaohongshu && (
+          <Link href={xiaohongshu} title={zh ? '小红书' : 'RedNote (Xiaohongshu)'}>
+            <svg className="rednote" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path d={brandIcons.xiaohongshu} />
+            </svg><span>{zh ? '小红书' : 'RedNote'}</span>
           </Link>
         )}
         <WeChat id={wechat} zh={zh} />
