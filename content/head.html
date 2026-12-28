@@ -1,0 +1,11 @@
+<script type="module">
+  // PRISM mounts the panel on demand and updates its text on language switches.
+  // Remove bibtex_notice from a paper to restore its regular citation.
+  const notices = new MutationObserver(() => {
+    for (const citation of document.querySelectorAll('.card pre')) {
+      const notice = citation.textContent.match(/^\s*bibtex_notice\s*=\s*\{([^{}]+)\}/m);
+      if (notice) citation.textContent = notice[1];
+    }
+  });
+  notices.observe(document.getElementById('root'), { childList: true, characterData: true, subtree: true });
+</script>
