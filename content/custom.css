@@ -240,7 +240,7 @@ footer p > span.ml-2 {display:none}
   .seaside {grid-area:1/2}
   .photo-window {aspect-ratio:1; border-radius:14px}
   .photo-window img {width:169%; transform:translate(-56%,-49%)}
-  .gulls {display:none}
+  .gulls {width:clamp(40px,44%,68px); top:-12%; left:auto; right:100%}
   .waves {right:-8%; width:44%}
   #intro .bio {grid-column:1/-1; margin:24px 0 14px; font-size:16px; line-height:1.65}
   #intro .bio:lang(zh) {font-size:16px; line-height:1.8}
