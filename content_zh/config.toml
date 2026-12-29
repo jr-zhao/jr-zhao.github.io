@@ -38,5 +38,11 @@ type = "page"
 target = "education"
 href = "/education"
 
+[[navigation]]
+title = "简历"
+type = "link"
+href = "/Jiangrui-Zhao-CV-zh.pdf"
+icon = "file-text"
+
 [footer]
 text = "© 赵江睿"

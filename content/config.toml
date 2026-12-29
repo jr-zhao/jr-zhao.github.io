@@ -67,6 +67,12 @@ type = "page"
 target = "education"
 href = "/education"
 
+[[navigation]]
+title = "CV"
+type = "link"
+href = "/Jiangrui-Zhao-CV-en.pdf"
+icon = "file-text"
+
 [footer]
 text = "© Jiangrui Zhao"
 show_date = false
